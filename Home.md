@@ -3,7 +3,7 @@
 _**Proof of Concept (PoC) creator for Pentesters**_
 
 Most of the time is spent on finding the bad stuff during a Web PenTest, reports are time consuming and you need to deliver your results as soon as possible, however in the end the one that will need to fix the issue (or push others to do it) will need to really understand the impact of the findings included in a report.
-When you show raw Database data from a SQLi it's very visible for your costumer that the impact is High, however when the finding need some other factors the impact become more complicated to be demonstrated to non technical people, just a _request_ and _response_ is not enough and how long are you willing to take in order to create a nice screenshot for being included in your report.
+When you show raw Database data from a SQLi it's very visible for your customer that the impact is High, however when the finding need some other factors the impact become more complicated to be demonstrated to non technical people, just a _request_ and _response_ is not enough and how long are you willing to take in order to create a nice screenshot for being included in your report.
 
 What about using "something" that is the server you mention as 'evil.com' that can be used by the bad guys against your costumer's company, even better if you know that the evil server is not that "evil" and you can validate, modify or disable it's contents, would be nice to have "something" for creating nice screen-shots, what about reproducing the finding during that meeting when your are trying to show the impact of your findings, not just a pop-up alert for XSS, what if you show an inoffensive but scaring partial defacement or a javascript keylogger in action.
 
@@ -49,7 +49,7 @@ Pyttacker Server it's a simple web server that will be used for creating the PoC
 ```
 python pyttacker.py 9090
 ```
-No worries if you just double clicked the tool and the port is already locked since the tool will ask for another port until the process is started or aborted.
+No worries if you just double clicked the tool and the port is already used by another application since the tool will ask for another port until the process is started or aborted.
 
 _**Opening the interface**_
 
