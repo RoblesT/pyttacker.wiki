@@ -61,7 +61,7 @@ http://127.0.0.1:9090
 You will find more information about how to use the tool [here](https://github.com/roblest/pyttacker/wiki)
 ### Project Links:
 
- * [OWASP Pyttacker Project](https://github.com/chjj)
+ * [OWASP Pyttacker Project](https://github.com/roblest/pyttacker/)
  * [OWASP](https://www.owasp.org)
  * [OWASP Costa Rica](https://www.owasp.org/index.php/Costa_Rica)
  * [Robles+](https://www.roblest.com) Roblest.com Security & Research
